@@ -1,0 +1,8 @@
+metric,value,unit
+total_cost,48250.75,USD
+previous_month_cost,44100.20,USD
+forecast_month_end,52400.00,USD
+month_over_month_change,9.4,percent
+active_resources,1420,count
+billing_period,December 2026,
+currency,USD,

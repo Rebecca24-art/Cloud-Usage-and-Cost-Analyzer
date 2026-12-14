@@ -1,0 +1,31 @@
+month,service_id,service_name,category,cost_usd,percentage_of_total,running_instances,vcpu_hours,storage_gb,active_databases,backup_storage_gb,io_requests,total_storage_tb,requests_count,data_transfer_out_tb,total_invocations,compute_seconds_gb_s,cluster_count,node_count
+2026-07,ec2,"Amazon EC2 (Compute)",Compute,16200.00,37.5,280,398000,12800,,,,,,,,,,,
+2026-07,rds,"Amazon RDS (Databases)",Database,10500.00,24.3,,,,,42,7800,1100000000,,,,,,,,
+2026-07,s3,"Amazon S3 (Storage & CDN)",Storage,8200.00,19.0,,,,,,,,168,4200000000,41,,,,,
+2026-07,lambda,"AWS Lambda (Serverless)",Compute,4100.00,9.5,,,,,,,,,,,,38000000000,1600000,,,
+2026-07,eks,"Amazon EKS (Kubernetes)",Containers,4200.00,9.7,,,,,,,,,,,,,,,,7,84
+2026-08,ec2,"Amazon EC2 (Compute)",Compute,16850.00,37.8,295,412000,13200,,,,,,,,,,,
+2026-08,rds,"Amazon RDS (Databases)",Database,10750.00,24.1,,,,,43,7900,1120000000,,,,,,,,
+2026-08,s3,"Amazon S3 (Storage & CDN)",Storage,8400.00,18.9,,,,,,,,172,4350000000,42,,,,,
+2026-08,lambda,"AWS Lambda (Serverless)",Compute,4250.00,9.5,,,,,,,,,,,,39500000000,1650000,,,
+2026-08,eks,"Amazon EKS (Kubernetes)",Containers,4300.00,9.6,,,,,,,,,,,,,,,,7,86
+2026-09,ec2,"Amazon EC2 (Compute)",Compute,17200.00,38.0,305,428000,13800,,,,,,,,,,,
+2026-09,rds,"Amazon RDS (Databases)",Database,10900.00,24.1,,,,,44,8050,1150000000,,,,,,,,
+2026-09,s3,"Amazon S3 (Storage & CDN)",Storage,8600.00,19.0,,,,,,,,178,4500000000,43,,,,,
+2026-09,lambda,"AWS Lambda (Serverless)",Compute,4350.00,9.6,,,,,,,,,,,,41000000000,1700000,,,
+2026-09,eks,"Amazon EKS (Kubernetes)",Containers,4200.00,9.3,,,,,,,,,,,,,,,,8,88
+2026-10,ec2,"Amazon EC2 (Compute)",Compute,17650.00,38.1,312,435000,14100,,,,,,,,,,,
+2026-10,rds,"Amazon RDS (Databases)",Database,11000.00,23.8,,,,,45,8100,1180000000,,,,,,,,
+2026-10,s3,"Amazon S3 (Storage & CDN)",Storage,8750.00,18.9,,,,,,,,181,4650000000,44,,,,,
+2026-10,lambda,"AWS Lambda (Serverless)",Compute,4400.00,9.5,,,,,,,,,,,,42000000000,1750000,,,
+2026-10,eks,"Amazon EKS (Kubernetes)",Containers,4500.00,9.7,,,,,,,,,,,,,,,,8,92
+2026-11,ec2,"Amazon EC2 (Compute)",Compute,18100.00,38.1,318,445000,14300,,,,,,,,,,,
+2026-11,rds,"Amazon RDS (Databases)",Database,11100.00,23.3,,,,,45,8150,1190000000,,,,,,,,
+2026-11,s3,"Amazon S3 (Storage & CDN)",Storage,8850.00,18.6,,,,,,,,183,4700000000,44,,,,,
+2026-11,lambda,"AWS Lambda (Serverless)",Compute,4450.00,9.4,,,,,,,,,,,,42200000000,1780000,,,
+2026-11,eks,"Amazon EKS (Kubernetes)",Containers,5100.00,10.7,,,,,,,,,,,,,,,,8,94
+2026-12,ec2,"Amazon EC2 (Compute)",Compute,18450.30,38.2,320,452100,14500,,,,,,,,,,,
+2026-12,rds,"Amazon RDS (Databases)",Database,11200.45,23.2,,,,,45,8200,1200000000,,,,,,,,
+2026-12,s3,"Amazon S3 (Storage & CDN)",Storage,8900.00,18.4,,,,,,,,185,4800000000,45,,,,,
+2026-12,lambda,"AWS Lambda (Serverless)",Compute,4500.00,9.3,,,,,,,,,,,,42500000000,1800000,,,
+2026-12,eks,"Amazon EKS (Kubernetes)",Containers,5200.00,10.9,,,,,,,,,,,,,,,,8,96

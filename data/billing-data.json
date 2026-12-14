@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "totalCost": 48250.75,
+    "previousMonthCost": 44100.20,
+    "currency": "USD",
+    "billingPeriod": "December 2026",
+    "forecastMonthEnd": 52400.00,
+    "activeResources": 1420
+  },
+  "services": [
+    {
+      "id": "ec2",
+      "name": "Amazon EC2 (Compute)",
+      "category": "Compute",
+      "cost": 18450.30,
+      "percentage": 38.2,
+      "changeFromLastMonth": "+8.4%",
+      "runningInstances": 320,
+      "vCpuHours": "452,100 hrs",
+      "storageGb": "14,500 GB",
+      "regions": {
+        "us-east-1": 11200.10,
+        "us-west-2": 4850.20,
+        "eu-central-1": 2400.00
+      }
+    },
+    {
+      "id": "rds",
+      "name": "Amazon RDS (Databases)",
+      "category": "Database",
+      "cost": 11200.45,
+      "percentage": 23.2,
+      "changeFromLastMonth": "+4.1%",
+      "activeDatabases": 45,
+      "backupStorageGb": "8,200 GB",
+      "ioRequests": "1.2B IOPS",
+      "regions": {
+        "us-east-1": 7100.25,
+        "us-west-2": 3100.10,
+        "eu-central-1": 1000.10
+      }
+    },
+    {
+      "id": "s3",
+      "name": "Amazon S3 (Storage & CDN)",
+      "category": "Storage",
+      "cost": 8900.00,
+      "percentage": 18.4,
+      "changeFromLastMonth": "-1.5%",
+      "totalStorageTb": "185 TB",
+      "requestsCount": "4.8B req",
+      "dataTransferOut": "45 TB",
+      "regions": {
+        "us-east-1": 5200.00,
+        "us-west-2": 2500.00,
+        "eu-central-1": 1200.00
+      }
+    },
+    {
+      "id": "lambda",
+      "name": "AWS Lambda (Serverless)",
+      "category": "Compute",
+      "cost": 4500.00,
+      "percentage": 9.3,
+      "changeFromLastMonth": "+15.8%",
+      "totalInvocations": "42.5B",
+      "computeSeconds": "1.8M GB-s",
+      "regions": {
+        "us-east-1": 2800.00,
+        "us-west-2": 1200.00,
+        "eu-central-1": 500.00
+      }
+    },
+    {
+      "id": "eks",
+      "name": "Amazon EKS (Kubernetes)",
+      "category": "Containers",
+      "cost": 5200.00,
+      "percentage": 10.9,
+      "changeFromLastMonth": "+2.2%",
+      "clusterCount": 8,
+      "nodeCount": 96,
+      "regions": {
+        "us-east-1": 3400.00,
+        "us-west-2": 1800.00
+      }
+    }
+  ],
+  "dailyTrend": [
+    { "date": "Dec 01", "cost": 1520.40 },
+    { "date": "Dec 02", "cost": 1490.10 },
+    { "date": "Dec 03", "cost": 1580.20 },
+    { "date": "Dec 04", "cost": 1610.50 },
+    { "date": "Dec 05", "cost": 1550.00 },
+    { "date": "Dec 06", "cost": 1620.80 },
+    { "date": "Dec 07", "cost": 1690.30 },
+    { "date": "Dec 08", "cost": 1570.60 },
+    { "date": "Dec 09", "cost": 1640.20 },
+    { "date": "Dec 10", "cost": 1650.00 }
+  ],
+  "costAnomalies": [
+    {
+      "id": "anom-1",
+      "service": "AWS Lambda",
+      "impact": "+$620.00",
+      "date": "2026-12-07",
+      "description": "Infinite retry loop in image-processor function on us-east-1."
+    },
+    {
+      "id": "anom-2",
+      "service": "Amazon EC2",
+      "impact": "+$1,200.00",
+      "date": "2026-12-04",
+      "description": "Unattached gp3 EBS volumes provisioned during staging cluster test."
+    }
+  ]
+}

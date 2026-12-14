@@ -1,0 +1,6 @@
+service_id,service_name,category,cost_usd,percentage_of_total,mom_change_percent,running_instances,vcpu_hours,storage_gb,active_databases,backup_storage_gb,io_requests,total_storage_tb,requests_count,data_transfer_out_tb,total_invocations,compute_seconds_gb_s,cluster_count,node_count,region_us_east_1,region_us_west_2,region_eu_central_1
+ec2,"Amazon EC2 (Compute)",Compute,18450.30,38.2,+8.4,320,452100,14500,,,,,,,,,,11200.10,4850.20,2400.00
+rds,"Amazon RDS (Databases)",Database,11200.45,23.2,+4.1,,,,,45,8200,1200000000,,,,,,,7100.25,3100.10,1000.10
+s3,"Amazon S3 (Storage & CDN)",Storage,8900.00,18.4,-1.5,,,,,,,,185,4800000000,45,,,,5200.00,2500.00,1200.00
+lambda,"AWS Lambda (Serverless)",Compute,4500.00,9.3,+15.8,,,,,,,,,,,,42500000000,1800000,,,2800.00,1200.00,500.00
+eks,"Amazon EKS (Kubernetes)",Containers,5200.00,10.9,+2.2,,,,,,,,,,,,,,,,8,96,3400.00,1800.00,

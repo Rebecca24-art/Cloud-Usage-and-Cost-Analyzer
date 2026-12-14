@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Option 4 — Warm Sand &amp; Forest (INR)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#faf7ef;color:#1c1917}
+  header{background:#fff;border-bottom:1px solid #e7dfcb;padding:1.25rem 2rem;position:sticky;top:0;z-index:10}
+  .wrap{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+  .brand{display:flex;gap:.75rem;align-items:center}
+  .icon{width:44px;height:44px;background:#064e3b;border-radius:10px;color:#fde68a;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+  .brand h1{font-size:1.125rem;font-weight:700}.brand p{font-size:.85rem;color:#78716c}
+  .meta{font-size:.85rem;color:#78716c}
+  main{max-width:1200px;margin:auto;padding:2rem}
+  .note{background:#fef3c7;border:1px solid #fcd34d;border-radius:12px;padding:1.25rem;margin-bottom:1.5rem}
+  .note strong{color:#92400e}.note p{color:#78350f;font-size:.9rem;margin-top:.25rem}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.5rem}
+  .kpi{background:#fff;border:1px solid #e7dfcb;border-radius:12px;padding:1.25rem;display:flex;justify-content:space-between;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+  .kpi .label{font-size:.72rem;font-weight:700;text-transform:uppercase;color:#78716c}
+  .kpi .value{font-size:1.65rem;font-weight:800;margin:.3rem 0}
+  .kpi .changeFull{font-size:.82rem}.up{color:#059669}.warn-up{color:#dc2626;font-weight:600}.down-good{color:#059669;font-weight:600}
+  .kpi .ic{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:#faf7ef}
+  .grid{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin-bottom:1.5rem}
+  .card{background:#fff;border:1px solid #e7dfcb;border-radius:12px;padding:1.5rem;height:300px}
+  .card h3{font-size:1rem}.card p{font-size:.78rem;color:#78716c;margin:.15rem 0 1rem}
+  table{width:100%;border-collapse:collapse;background:#fff}
+  th{font-size:.72rem;text-transform:uppercase;color:#78716c;text-align:left;padding:.85rem 1.25rem;border-bottom:1px solid #e7dfcb;background:#faf7ef}
+  td{padding:.85rem 1.25rem;font-size:.9rem;border-bottom:1px solid #f5f0e1}
+  .tw{background:#fff;border:1px solid #e7dfcb;border-radius:12px;overflow:hidden}
+  .tw h3{padding:1.1rem 1.5rem;border-bottom:1px solid #e7dfcb;background:#faf7ef}
+  .badge{display:inline-block;padding:.15rem .6rem;border-radius:999px;font-size:.78rem;font-weight:700;background:#ecfdf5;color:#065f46}
+  footer{max-width:1200px;margin:1.5rem auto 3rem;padding:0 2rem;text-align:center;color:#a8a29e;font-size:.78rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="icon">☁</div><div><h1>Cloud Billing Dashboard</h1><p>December 2026 · ₹ INR</p></div></div><div class="meta">Last updated: 10 Dec 2026 · 14:32 UTC</div></div></header>
+<main>
+  <div class="note"><strong>⚠ Cost Anomalies Detected</strong><p>2 unusual spending patterns identified this month. Total impact: <strong>+₹1,51,060.00</strong> (₹51,460.00 + ₹99,600.00).</p></div>
+  <div class="kpis">
+    <div class="kpi"><div><div class="label">Total Spend (This Month)</div><div class="value">₹40,04,812.25</div><div class="changeFull warn-up">▲ +9.4% ↑ <span style="font-weight:400;color:#78716c">vs Nov 2026 — cost went UP, so this is red (bad)</span></div></div><div class="ic" style="color:#064e3b">$</div></div>
+    <div class="kpi"><div><div class="label">Forecast (Month End)</div><div class="value">₹43,49,200.00</div></div><div class="ic" style="color:#059669">↗</div></div>
+    <div class="kpi"><div><div class="label">Active Resources</div><div class="value">1,420</div></div><div class="ic" style="color:#78716c">🖥</div></div>
+    <div class="kpi"><div><div class="label">Anomalies Detected</div><div class="value">2</div><div class="changeFull warn-up">Needs attention</div></div><div class="ic" style="color:#dc2626">⚠</div></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Daily Cost Trend (₹ per day)</h3><p>Last 10 days — hover shows ₹ value</p><div style="height:190px;display:flex;align-items:center;justify-content:center;color:#a8a29e">Line chart: ~₹1.24L – ₹1.40L / day</div></div>
+    <div class="card"><h3>Cost by Service</h3><p>% of total spend</p><div style="height:190px;display:flex;align-items:center;justify-content:center;color:#a8a29e">Donut: EC2 38.2% · RDS 23.2% · S3 18.4% · Lambda 9.3% · EKS 10.9%</div></div>
+  </div>
+  <div class="tw">
+    <h3>Service Details</h3>
+    <table>
+      <thead><tr><th>Service</th><th>Cost This Month</th><th>% of Total</th><th>Change vs Last Month</th></tr></thead>
+      <tbody>
+        <tr><td><span class="badge">EC2</span> Amazon EC2<br><small style="color:#78716c">Compute · 320 instances</small></td><td>₹15,31,375.00</td><td>38.2%</td><td class="warn-up">+8.4% ▲ cost up</td></tr>
+        <tr><td><span class="badge">RDS</span> Amazon RDS<br><small style="color:#78716c">Database · 45 databases</small></td><td>₹9,29,637.35</td><td>23.2%</td><td class="warn-up">+4.1% ▲ cost up</td></tr>
+        <tr><td><span class="badge">S3</span> Amazon S3<br><small style="color:#78716c">Storage · 185 TB</small></td><td>₹7,38,700.00</td><td>18.4%</td><td class="down-good">−1.5% ▼ cost down (good)</td></tr>
+        <tr><td><span class="badge">Lambda</span> AWS Lambda<br><small style="color:#78716c">Serverless · 42.5B invokes</small></td><td>₹3,73,500.00</td><td>9.3%</td><td class="warn-up">+15.8% ▲ cost up</td></tr>
+        <tr><td><span class="badge">EKS</span> Amazon EKS<br><small style="color:#78716c">Containers · 8 clusters</small></td><td>₹4,31,600.00</td><td>10.9%</td><td class="warn-up">+2.2% ▲ cost up</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:1rem;font-size:.85rem;color:#78716c;line-height:1.6"><strong>“MoM” explained:</strong> MoM = <em>Month-on-Month</em> — this month’s cost compared with last month. I’ve renamed the column to <strong>“Change vs Last Month”</strong> so it’s clear. For <em>cost</em>, <span style="color:#dc2626"><strong>red = cost increased (bad)</strong></span>, <span style="color:#059669"><strong>green = cost decreased (good)</strong></span>.</p>
+</main>
+<footer>Data: AWS Cost Explorer (Mock, converted USD→INR @ ₹83) · Option 4 — Warm Sand &amp; Forest</footer>
+</body>
+</html>
